@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+models/
+checkpoints/
+whatsapp_chat.txt
+.ipynb_checkpoints/
